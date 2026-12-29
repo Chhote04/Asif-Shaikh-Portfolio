@@ -48,32 +48,32 @@ export const expertise = [
   {
     title: "Haircuts & Layers",
     text: "Precision women's haircut in Gwalior with modern layers and personalised looks.",
-    image: "/demo/demo-haircuts-1.png",
+    image: "/demo/demo-haircuts-1.webp",
   },
   {
     title: "Hair Colour",
     text: "Work with a hair colour specialist in Gwalior on professional techniques and customised shades.",
-    image: "/demo/demo-colour-1.png",
+    image: "/demo/demo-colour-1.webp",
   },
   {
     title: "Balayage & Highlights",
     text: "Balayage in Gwalior with dimensional colour, natural blending and modern highlights.",
-    image: "/demo/demo-balayage-1.png",
+    image: "/demo/demo-balayage-1.webp",
   },
   {
     title: "Bridal Hairstyling",
     text: "A bridal hairstylist in Gwalior for elegant wedding and special-occasion hairstyles.",
-    image: "/demo/demo-bridal-1.png",
+    image: "/demo/demo-bridal-1.webp",
   },
   {
     title: "Hair Treatments",
     text: "Professional hair-care and treatment services.",
-    image: "/demo/demo-treatment-1.png",
+    image: "/demo/demo-treatment-1.webp",
   },
   {
     title: "Party & Event Styling",
     text: "Beautiful looks for celebrations and occasions.",
-    image: "/demo/demo-styling-1.png",
+    image: "/demo/demo-styling-1.webp",
   },
 ];
 
@@ -105,7 +105,7 @@ export const portfolio: Work[] = ([
   ["balayage-2", "Balayage"],
   ["styling-2", "Styling"],
 ] as [string, Category][]).map(([f, category]) => ({
-  src: `/demo/demo-${f}.png`,
+  src: `/demo/demo-${f}.webp`,
   height: f.endsWith("-1") ? 1100 : 800,
   category,
   width: 800,
