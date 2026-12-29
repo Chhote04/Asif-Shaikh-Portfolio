@@ -10,7 +10,7 @@ export const site = {
   tagline: "Your Hair. Your Signature.",
   statement: "7 years of creativity. A lifetime of confidence.",
   heroText: "Creating beautiful transformations through creativity, precision and seven years of professional experience.",
-  whatsappNumber:  7974350591,
+  whatsappNumber:  "7974350591",
   instagramUrl: "https://instagram.com/asif_shaikh_8819",
   email: "",
   googleMapsUrl: "",
